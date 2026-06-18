@@ -1,0 +1,49 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "Sans";
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: #000000;
+}
+
+#waybar {
+    padding: 4px 6px;
+    background: rgba(30, 30, 30, 0.95);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+#workspaces {
+    padding: 2px 2px;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    margin: 0 2px;
+    background: transparent;
+    color: #666666;
+    border-radius: 20px;
+    min-width: 22px;
+    min-height: 24px;
+    font-weight: 400;
+}
+
+#workspaces button.active {
+    background: #ffffff;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+#workspaces button.empty {
+    color: #3a3a3a;
+}
+
+#workspaces button.occupied {
+    color: #999999;
+}
